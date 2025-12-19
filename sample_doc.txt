@@ -1,0 +1,38 @@
+Machine Learning Basics
+
+Machine learning is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed.
+
+Types of Machine Learning:
+
+1. Supervised Learning
+Supervised learning uses labeled data to train models. The algorithm learns from input-output pairs.
+Examples: Classification, Regression
+Common algorithms: Linear Regression, Decision Trees, Neural Networks
+
+2. Unsupervised Learning
+Unsupervised learning finds patterns in unlabeled data.
+Examples: Clustering, Dimensionality Reduction
+Common algorithms: K-Means, PCA, Autoencoders
+
+3. Reinforcement Learning
+The agent learns by interacting with an environment and receiving rewards or penalties.
+Examples: Game playing, Robotics
+Common algorithms: Q-Learning, Deep Q-Networks, Policy Gradients
+
+Key Concepts:
+
+Training Data: Data used to train the model
+Test Data: Data used to evaluate model performance
+Overfitting: Model performs well on training data but poorly on new data
+Underfitting: Model is too simple to capture patterns
+
+Neural Networks:
+Neural networks are inspired by the human brain. They consist of layers of interconnected nodes (neurons).
+Deep learning uses neural networks with many layers (deep neural networks).
+
+Applications:
+- Image Recognition
+- Natural Language Processing
+- Speech Recognition
+- Autonomous Vehicles
+- Medical Diagnosis

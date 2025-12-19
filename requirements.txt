@@ -1,0 +1,19 @@
+# Phase 1: Basic LLM
+ollama
+gradio
+
+# Phase 2: RAG
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+pypdf
+sentence-transformers
+
+# Phase 3: Fine-tuning (Optional - only if doing actual training)
+torch
+transformers
+peft
+datasets
+accelerate
+bitsandbytes

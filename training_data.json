@@ -1,0 +1,22 @@
+[
+  {
+    "instruction": "What is machine learning?",
+    "output": "Machine learning is a subset of AI that enables computers to learn from data without explicit programming. It uses algorithms to identify patterns and make decisions."
+  },
+  {
+    "instruction": "Explain supervised learning",
+    "output": "Supervised learning uses labeled data to train models. The algorithm learns from input-output pairs to make predictions on new data. Common examples include classification and regression."
+  },
+  {
+    "instruction": "What is overfitting?",
+    "output": "Overfitting occurs when a model performs well on training data but poorly on new data. It happens when the model learns noise instead of patterns. Solutions include regularization and more training data."
+  },
+  {
+    "instruction": "Define neural networks",
+    "output": "Neural networks are computing systems inspired by biological neural networks. They consist of interconnected nodes (neurons) organized in layers that process and transform data."
+  },
+  {
+    "instruction": "What is deep learning?",
+    "output": "Deep learning uses neural networks with multiple layers (deep neural networks) to learn hierarchical representations of data. It excels at tasks like image recognition and natural language processing."
+  }
+]
